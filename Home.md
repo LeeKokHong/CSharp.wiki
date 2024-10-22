@@ -1,19 +1,5 @@
 Welcome to the CSharp wiki!
 
-`Test `
-`using System;`
-`namespace HelloWorld`
-`{`
-  `class Program`
-  `{`
-    `static void Main(string[] args)`
-    `{`
-      `Console.WriteLine("Hello World!");    `
-    `}`
-  `}`
-`}`
-
-
 // Comments
 // This is a comment
 /* This is a comment */
