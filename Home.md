@@ -163,3 +163,139 @@ while (i < 10)
   Console.WriteLine(i);
   i++;
 }
+
+// Arrays
+string[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+Console.WriteLine(cars[0]);
+
+// Loop Array 1
+string[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+for (int i = 0; i < cars.Length; i++) 
+{
+  Console.WriteLine(cars[i]);
+}
+
+// Loop Array 2
+string[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+foreach (string i in cars) 
+{
+  Console.WriteLine(i);
+}
+
+// Sort Array
+string[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+Array.Sort(cars);
+foreach (string i in cars)
+{
+  Console.WriteLine(i);
+}
+
+// Array (Max, Min, Sum) using Linq
+using System;
+using System.Linq;
+namespace MyApplication
+{
+  class Program
+  {
+    static void Main(string[] args)
+    {
+      int[] myNumbers = {5, 1, 8, 9};
+      Console.WriteLine(myNumbers.Max());  // returns the largest value
+      Console.WriteLine(myNumbers.Min());  // returns the smallest value
+      Console.WriteLine(myNumbers.Sum());  // returns the sum of elements
+    }
+  }
+}
+
+// Multidimension Array
+int[,] numbers = { {1, 4, 2}, {3, 6, 8} };
+for (int i = 0; i < numbers.GetLength(0); i++) 
+{ 
+  for (int j = 0; j < numbers.GetLength(1); j++) 
+  { 
+    Console.WriteLine(numbers[i, j]); 
+  } 
+}
+
+// Method
+static void MyMethod() 
+{
+  Console.WriteLine("Inside test");
+}
+static void Main(string[] args)
+{
+  MyMethod();
+  MyMethod();
+}
+
+// Method Parameter
+static void MyMethod(string fname, int age) 
+{
+  Console.WriteLine(fname + " is " + age);
+}
+static void Main(string[] args)
+{
+  MyMethod("Liam", 5);
+  MyMethod("Jenny", 8);
+  MyMethod("Anja", 31);
+}
+
+// Method Default Parameter
+static void MyMethod(string country = "Norway") 
+{
+  Console.WriteLine(country);
+}
+static void Main(string[] args)
+{
+  MyMethod("Sweden");
+  MyMethod("India");
+  MyMethod();
+  MyMethod("USA");
+}
+
+// Method Return value
+static int MyMethod(int x, int y) 
+{
+  return x + y;
+}
+static void Main(string[] args)
+{
+  int z = MyMethod(5, 3);
+  Console.WriteLine(z);
+}
+
+// Method Named Argument
+static void MyMethod(string child1, string child2, string child3) 
+{
+  Console.WriteLine("The youngest child is: " + child3);
+}
+
+static void Main(string[] args)
+{
+  MyMethod(child3: "John", child1: "Liam", child2: "Liam");
+}
+// The youngest child is: John
+
+// Classes
+class Car // << class = car
+{
+  string color = "red"; // << attribute = color, value = red
+
+  static void Main(string[] args)
+  {
+    Car myObj = new Car(); // << Object = myObj
+    Console.WriteLine(myObj.color);
+  }
+}
+
+// Classes Member
+class MyClass                  // The class
+{
+  // Class members
+  string color = "red";        // field
+  int maxSpeed = 200;          // field
+  public void fullThrottle()   // method
+  {
+    Console.WriteLine("The car is going as fast as it can!");
+  }
+}
