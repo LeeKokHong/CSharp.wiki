@@ -101,3 +101,65 @@ else
 int time = 20;
 string result = (time < 18) ? "Good day." : "Good evening.";
 Console.WriteLine(result);
+
+// switch
+switch (x) 
+{
+  case 1:
+    Console.WriteLine("One");
+    break;
+  case 2:
+    Console.WriteLine("Two");
+    break;
+  default:
+    Console.WriteLine("Else");
+    break;
+}
+
+// While
+int i = 0;
+while (i < 5) 
+{
+  Console.WriteLine(i);
+  i++;
+}
+int i = 0;
+do 
+{
+  Console.WriteLine(i);
+  i++;
+}
+while (i < 5);
+
+// For
+for (int i = 0; i < 5; i++) 
+{
+  Console.WriteLine(i);
+}
+// ForEach
+string[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
+foreach (string i in cars) 
+{
+  Console.WriteLine(i);
+}
+
+// Break / Continue
+for (int i = 0; i < 10; i++) 
+{
+  if (i == 4) 
+  {
+    break;
+  }
+  Console.WriteLine(i);
+}
+int i = 0;
+while (i < 10) 
+{
+  if (i == 4) 
+  {
+    i++;
+    continue;
+  }
+  Console.WriteLine(i);
+  i++;
+}
